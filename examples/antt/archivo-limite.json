@@ -1,0 +1,1530 @@
+{
+  "antt": {
+    "kernel_build": "src-84206f3683e9863fa6b36ad2603925dcde76001f6a97e32112480b8f396e57ec.bid-c87cc8dc71625887c72bcebeda02fe97cd5ddc1c",
+    "version": "0.0.0"
+  },
+  "caught": [],
+  "counters": {
+    "elab_micros": 9372,
+    "elab_peak_bytes": 27680,
+    "elab_peak_charged_bytes": 27680,
+    "elab_steps": 1486,
+    "generated_steps": 239,
+    "kernel_micros": 1481,
+    "kernel_peak_bytes": 88392,
+    "kernel_peak_charged_bytes": 88392,
+    "kernel_steps": 4104,
+    "metas_created": 0,
+    "metas_solved": 0
+  },
+  "declarations": [
+    {
+      "assumed": false,
+      "auxiliary": [],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 223,
+        "kernel_micros": 319,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [],
+        "body_hash": null,
+        "interface_hash": "c96b49e2e3ea48e2c638870c9f7e555f9e2d446074dad3cbe7778e73dbd09b22",
+        "item": "data",
+        "name": "bench.add-steps.ℕ",
+        "sorts": [
+          "bench.add-steps.ℕ"
+        ]
+      },
+      "kernel_checked": true,
+      "kind": "data",
+      "memory": {
+        "elaboration_peak_bytes": 27680,
+        "elaboration_peak_charged_bytes": 27680,
+        "kernel_peak_bytes": 0,
+        "kernel_peak_charged_bytes": 0
+      },
+      "name": "ℕ",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          695,
+          698
+        ],
+        "end": [
+          10,
+          7
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          10,
+          6
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 208,
+        "generated": 239,
+        "kernel": 0,
+        "largest_task": {
+          "elaboration": 208,
+          "kernel": 0
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 208,
+          "terms": 0,
+          "unification": 0,
+          "zonking": 0
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": 942,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.add.@unfolding",
+          "type": "ℕ → ℕ → ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 192,
+        "kernel_micros": 127,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{add}",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "47b7f395089be5e9226a032eb1ee376f3cdb4953aa3395c86c44693e1d280a86",
+            "interface_hash": "08946f814a7645a306680b8384ed724a3ac377d3d49dc3df8d31ddfe685b0425",
+            "name": "bench.add-steps.add.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "0599a18731d5b05a2188320913e1c69c4b8d9a7c64660a4589904b9d855f187d",
+        "item": "def",
+        "name": "bench.add-steps.add",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 16464,
+        "elaboration_peak_charged_bytes": 16464,
+        "kernel_peak_bytes": 912,
+        "kernel_peak_charged_bytes": 912
+      },
+      "name": "add",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          749,
+          752
+        ],
+        "end": [
+          14,
+          4
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          14,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 153,
+        "generated": 0,
+        "kernel": 28,
+        "largest_task": {
+          "elaboration": 153,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 42,
+          "confirmation": 64,
+          "signature": 15,
+          "terms": 10,
+          "unification": 0,
+          "zonking": 22
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": 144,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.addE.@unfolding",
+          "type": "ℕ → ℕ → ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 108,
+        "kernel_micros": 32,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{addE}",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "839d0517c14d5938aebb1792427720d23386d0cbfd8a9b560ef21dc6200c1e9e",
+            "interface_hash": "08946f814a7645a306680b8384ed724a3ac377d3d49dc3df8d31ddfe685b0425",
+            "name": "bench.add-steps.addE.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "7a43867ec07bd94333b70deaac063c60335090ea4a50fb8829a7d440821993e8",
+        "item": "def",
+        "name": "bench.add-steps.addE",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 10744,
+        "elaboration_peak_charged_bytes": 10744,
+        "kernel_peak_bytes": 688,
+        "kernel_peak_charged_bytes": 688
+      },
+      "name": "addE",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          824,
+          828
+        ],
+        "end": [
+          18,
+          5
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          18,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 70,
+        "generated": 0,
+        "kernel": 14,
+        "largest_task": {
+          "elaboration": 70,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 20,
+          "confirmation": 0,
+          "signature": 15,
+          "terms": 7,
+          "unification": 0,
+          "zonking": 28
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": 70,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.doubleE.@unfolding",
+          "type": "ℕ → ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 139,
+        "kernel_micros": 85,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{doubleE}",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "ca1421070f2d6d4794b3ba559cdca25636decaf54689fb1d7b22d95628116207",
+            "interface_hash": "6d23d4274a4c1cb23d659b348832090974eb7447fa5c961bf6d380a061ca5d03",
+            "name": "bench.add-steps.doubleE.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "e487ea6e6b9e7b66c5ba5c59e35c3be32e9d6d4097e8624796189a7905a744b4",
+        "item": "def",
+        "name": "bench.add-steps.doubleE",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 9744,
+        "elaboration_peak_charged_bytes": 9744,
+        "kernel_peak_bytes": 872,
+        "kernel_peak_charged_bytes": 872
+      },
+      "name": "doubleE",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          913,
+          920
+        ],
+        "end": [
+          21,
+          8
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          21,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 115,
+        "generated": 0,
+        "kernel": 26,
+        "largest_task": {
+          "elaboration": 115,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 20,
+          "confirmation": 65,
+          "signature": 10,
+          "terms": 5,
+          "unification": 0,
+          "zonking": 15
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": 106,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.ten.@unfolding",
+          "type": "ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 34,
+        "kernel_micros": 25,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{ten}",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "46421d68567d81ac65fae6b70f14a91a4bb01213a170d4934a0d448af4041651",
+            "interface_hash": "e706e35edd8572dbffd8b44310522be32759fcbfa1608e3855d1980d2dea16f1",
+            "name": "bench.add-steps.ten.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "97ce0f4343976d8f82768a91315d518ce898b2818c16315cacc785856b958ffe",
+        "item": "def",
+        "name": "bench.add-steps.ten",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 48,
+        "elaboration_peak_charged_bytes": 48,
+        "kernel_peak_bytes": 368,
+        "kernel_peak_charged_bytes": 368
+      },
+      "name": "ten",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1003,
+          1006
+        ],
+        "end": [
+          24,
+          4
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          24,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 30,
+        "generated": 0,
+        "kernel": 12,
+        "largest_task": {
+          "elaboration": 30,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 2,
+          "terms": 10,
+          "unification": 0,
+          "zonking": 18
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": 40,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.n1k.@unfolding",
+          "type": "ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 50,
+        "kernel_micros": 66,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{n1k}",
+        "bench.add-steps.add",
+        "bench.add-steps.doubleE",
+        "bench.add-steps.ten",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "643caa11ecae149bafcd218bc0dc02d61de9657e9f7c0e59063cb53c49b60a5a",
+            "interface_hash": "e706e35edd8572dbffd8b44310522be32759fcbfa1608e3855d1980d2dea16f1",
+            "name": "bench.add-steps.n1k.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "ccf2175b100a72453c5e0ac66b9c0573336fec746ce72ddd8141eef0fa0d3ad5",
+        "item": "def",
+        "name": "bench.add-steps.n1k",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 48,
+        "elaboration_peak_charged_bytes": 48,
+        "kernel_peak_bytes": 536,
+        "kernel_peak_charged_bytes": 536
+      },
+      "name": "n1k",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1083,
+          1086
+        ],
+        "end": [
+          27,
+          4
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          27,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 40,
+        "generated": 0,
+        "kernel": 13,
+        "largest_task": {
+          "elaboration": 40,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 2,
+          "terms": 15,
+          "unification": 0,
+          "zonking": 23
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": 52,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.n2k.@unfolding",
+          "type": "ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 27,
+        "kernel_micros": 15,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{n2k}",
+        "bench.add-steps.doubleE",
+        "bench.add-steps.n1k",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "32ec342b17f6781a00722b41531f195bcdd85025b082397c2de46b8a6c5b1d75",
+            "interface_hash": "e706e35edd8572dbffd8b44310522be32759fcbfa1608e3855d1980d2dea16f1",
+            "name": "bench.add-steps.n2k.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "a97dc6aa8e2ff9afcbde78b33b3ead52c263abd3d5af4ea86361427cb5cea420",
+        "item": "def",
+        "name": "bench.add-steps.n2k",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 32,
+        "elaboration_peak_charged_bytes": 32,
+        "kernel_peak_bytes": 88,
+        "kernel_peak_charged_bytes": 88
+      },
+      "name": "n2k",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1209,
+          1212
+        ],
+        "end": [
+          30,
+          4
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          30,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 13,
+        "generated": 0,
+        "kernel": 11,
+        "largest_task": {
+          "elaboration": 13,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 2,
+          "terms": 2,
+          "unification": 0,
+          "zonking": 9
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": 12,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 7487,
+        "kernel_micros": 267,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [
+        {
+          "actual": {
+            "glued": "Id ℕ (add n1k n1k) (add n1k n1k)"
+          },
+          "expected": {
+            "glued": "Id ℕ (add n1k n1k) n2k"
+          },
+          "kind": "ResourceLimit",
+          "limit": "steps",
+          "matter": {
+            "code": "elaboration-met-a-limit",
+            "met": {
+              "bytes": 4432,
+              "limit": "steps",
+              "steps": 1000,
+              "stood_at": 1000
+            },
+            "stopped": {
+              "at": {
+                "from": {
+                  "bytes": [
+                    1315,
+                    1319
+                  ],
+                  "end": [
+                    35,
+                    14
+                  ],
+                  "file": "add-steps.antt",
+                  "start": [
+                    35,
+                    10
+                  ]
+                },
+                "to": {
+                  "bytes": [
+                    1319,
+                    1319
+                  ],
+                  "end": [
+                    35,
+                    14
+                  ],
+                  "file": "add-steps.antt",
+                  "start": [
+                    35,
+                    14
+                  ]
+                }
+              },
+              "compared": {
+                "not_yet_data": "the-comparison-that-a-limit-stopped"
+              },
+              "deciding": null,
+              "phases": [
+                {
+                  "phase": {
+                    "form": "signature"
+                  },
+                  "steps": 20
+                },
+                {
+                  "phase": {
+                    "form": "terms"
+                  },
+                  "steps": 55
+                },
+                {
+                  "phase": {
+                    "form": "unification"
+                  },
+                  "steps": 91
+                },
+                {
+                  "phase": {
+                    "form": "clauses"
+                  },
+                  "steps": 0
+                },
+                {
+                  "phase": {
+                    "form": "confirmation"
+                  },
+                  "steps": 0
+                },
+                {
+                  "phase": {
+                    "form": "zonking"
+                  },
+                  "steps": 42
+                }
+              ],
+              "steps": 208
+            }
+          },
+          "message": "in the kernel's check of it (a second elaboration, cut short, found no fault: it was elaborating the text at 35:10–35:14): stopped at the step limit (1000 steps a task, where the default is 50000000) — of that elaboration's 208 steps, 43% went to comparisons (unification), 26% to elaborating terms, 20% to putting solutions in place (zonking), 9% to the signature (antt's JSON report has the figures, under `steps.phases`) — the kernel had unfolded `add` and `doubleE`, whose bodies as compiled hold a recursion — it stopped while comparing two types: the type expected of that text is `Id ℕ (add n1k n1k) n2k`, and that text's own type is `Id ℕ (add n1k n1k) (add n1k n1k)`, each as it stood when the comparison began, definitions not unfolded; `--step-limit N` sets the step limit",
+          "span": {
+            "bytes": [
+              1238,
+              1244
+            ],
+            "end": [
+              33,
+              7
+            ],
+            "file": "add-steps.antt",
+            "start": [
+              33,
+              1
+            ]
+          },
+          "summary": "in the kernel's check of it (a second elaboration, cut short, found no fault: it was elaborating the text at 35:10–35:14): stopped at the step limit (1000 steps a task, where the default is 50000000) — …[+552 bytes]",
+          "terms": [
+            {
+              "in": "finding",
+              "text": "Id ℕ (add n1k n1k) n2k"
+            },
+            {
+              "in": "finding",
+              "text": "Id ℕ (add n1k n1k) (add n1k n1k)"
+            }
+          ]
+        }
+      ],
+      "goals": [],
+      "kernel": null,
+      "kernel_checked": false,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 4432,
+        "elaboration_peak_charged_bytes": 4432,
+        "kernel_peak_bytes": 88240,
+        "kernel_peak_charged_bytes": 88240
+      },
+      "name": "same2k",
+      "notes": [
+        {
+          "message": "the kernel's check of this declaration met the step limit. antt then elaborated it again to look for a fault, and stopped after 208 steps with none found: what is said above about that stop comes from that run. A higher step limit may admit the declaration or show a fault",
+          "span": {
+            "bytes": [
+              1238,
+              1244
+            ],
+            "end": [
+              33,
+              7
+            ],
+            "file": "add-steps.antt",
+            "start": [
+              33,
+              1
+            ]
+          }
+        }
+      ],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1238,
+          1244
+        ],
+        "end": [
+          33,
+          7
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          33,
+          1
+        ]
+      },
+      "status": "rejected",
+      "steps": {
+        "elaboration": 208,
+        "generated": 0,
+        "kernel": 1000,
+        "largest_task": {
+          "elaboration": 145,
+          "kernel": 1000
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 20,
+          "terms": 55,
+          "unification": 91,
+          "zonking": 42
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": null,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 486,
+        "kernel_micros": 226,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [
+        {
+          "actual": {
+            "glued": "Id ℕ (addE n1k n1k) (addE n1k n1k)"
+          },
+          "expected": {
+            "glued": "Id ℕ (addE n1k n1k) n2k"
+          },
+          "kind": "ResourceLimit",
+          "limit": "steps",
+          "matter": {
+            "code": "elaboration-met-a-limit",
+            "met": {
+              "bytes": 2984,
+              "limit": "steps",
+              "steps": 1000,
+              "stood_at": 1000
+            },
+            "stopped": {
+              "at": {
+                "from": {
+                  "bytes": [
+                    1406,
+                    1410
+                  ],
+                  "end": [
+                    39,
+                    15
+                  ],
+                  "file": "add-steps.antt",
+                  "start": [
+                    39,
+                    11
+                  ]
+                },
+                "to": {
+                  "bytes": [
+                    1410,
+                    1410
+                  ],
+                  "end": [
+                    39,
+                    15
+                  ],
+                  "file": "add-steps.antt",
+                  "start": [
+                    39,
+                    15
+                  ]
+                }
+              },
+              "compared": {
+                "not_yet_data": "the-comparison-that-a-limit-stopped"
+              },
+              "deciding": null,
+              "phases": [
+                {
+                  "phase": {
+                    "form": "signature"
+                  },
+                  "steps": 20
+                },
+                {
+                  "phase": {
+                    "form": "terms"
+                  },
+                  "steps": 70
+                },
+                {
+                  "phase": {
+                    "form": "unification"
+                  },
+                  "steps": 78
+                },
+                {
+                  "phase": {
+                    "form": "clauses"
+                  },
+                  "steps": 0
+                },
+                {
+                  "phase": {
+                    "form": "confirmation"
+                  },
+                  "steps": 0
+                },
+                {
+                  "phase": {
+                    "form": "zonking"
+                  },
+                  "steps": 45
+                }
+              ],
+              "steps": 213
+            }
+          },
+          "message": "in the kernel's check of it (a second elaboration, cut short, found no fault: it was elaborating the text at 39:11–39:15): stopped at the step limit (1000 steps a task, where the default is 50000000) — of that elaboration's 213 steps, 36% went to comparisons (unification), 32% to elaborating terms, 21% to putting solutions in place (zonking), 9% to the signature (antt's JSON report has the figures, under `steps.phases`) — the kernel had unfolded `addE`, `doubleE` and `add`, whose bodies as compiled hold a recursion — it stopped while comparing two types: the type expected of that text is `Id ℕ (addE n1k n1k) n2k`, and that text's own type is `Id ℕ (addE n1k n1k) (addE n1k n1k)`, each as it stood when the comparison began, definitions not unfolded; `--step-limit N` sets the step limit",
+          "span": {
+            "bytes": [
+              1321,
+              1328
+            ],
+            "end": [
+              37,
+              8
+            ],
+            "file": "add-steps.antt",
+            "start": [
+              37,
+              1
+            ]
+          },
+          "summary": "in the kernel's check of it (a second elaboration, cut short, found no fault: it was elaborating the text at 39:11–39:15): stopped at the step limit (1000 steps a task, where the default is 50000000) — …[+563 bytes]",
+          "terms": [
+            {
+              "in": "finding",
+              "text": "Id ℕ (addE n1k n1k) n2k"
+            },
+            {
+              "in": "finding",
+              "text": "Id ℕ (addE n1k n1k) (addE n1k n1k)"
+            }
+          ]
+        }
+      ],
+      "goals": [],
+      "kernel": null,
+      "kernel_checked": false,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 2984,
+        "elaboration_peak_charged_bytes": 2984,
+        "kernel_peak_bytes": 64640,
+        "kernel_peak_charged_bytes": 64640
+      },
+      "name": "same2kE",
+      "notes": [
+        {
+          "message": "the kernel's check of this declaration met the step limit. antt then elaborated it again to look for a fault, and stopped after 213 steps with none found: what is said above about that stop comes from that run. A higher step limit may admit the declaration or show a fault",
+          "span": {
+            "bytes": [
+              1321,
+              1328
+            ],
+            "end": [
+              37,
+              8
+            ],
+            "file": "add-steps.antt",
+            "start": [
+              37,
+              1
+            ]
+          }
+        }
+      ],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1321,
+          1328
+        ],
+        "end": [
+          37,
+          8
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          37,
+          1
+        ]
+      },
+      "status": "rejected",
+      "steps": {
+        "elaboration": 213,
+        "generated": 0,
+        "kernel": 1000,
+        "largest_task": {
+          "elaboration": 140,
+          "kernel": 1000
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 20,
+          "terms": 70,
+          "unification": 78,
+          "zonking": 45
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": null,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 316,
+        "kernel_micros": 163,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [
+        {
+          "actual": {
+            "glued": "Id ℕ (add n2k n2k) (add n2k n2k)"
+          },
+          "expected": {
+            "glued": "Id ℕ (add n2k n2k) (doubleE n2k)"
+          },
+          "kind": "ResourceLimit",
+          "limit": "steps",
+          "matter": {
+            "code": "elaboration-met-a-limit",
+            "met": {
+              "bytes": 4824,
+              "limit": "steps",
+              "steps": 1000,
+              "stood_at": 1000
+            },
+            "stopped": {
+              "at": {
+                "from": {
+                  "bytes": [
+                    1499,
+                    1503
+                  ],
+                  "end": [
+                    43,
+                    14
+                  ],
+                  "file": "add-steps.antt",
+                  "start": [
+                    43,
+                    10
+                  ]
+                },
+                "to": {
+                  "bytes": [
+                    1503,
+                    1503
+                  ],
+                  "end": [
+                    43,
+                    14
+                  ],
+                  "file": "add-steps.antt",
+                  "start": [
+                    43,
+                    14
+                  ]
+                }
+              },
+              "compared": {
+                "not_yet_data": "the-comparison-that-a-limit-stopped"
+              },
+              "deciding": null,
+              "phases": [
+                {
+                  "phase": {
+                    "form": "signature"
+                  },
+                  "steps": 25
+                },
+                {
+                  "phase": {
+                    "form": "terms"
+                  },
+                  "steps": 57
+                },
+                {
+                  "phase": {
+                    "form": "unification"
+                  },
+                  "steps": 99
+                },
+                {
+                  "phase": {
+                    "form": "clauses"
+                  },
+                  "steps": 0
+                },
+                {
+                  "phase": {
+                    "form": "confirmation"
+                  },
+                  "steps": 0
+                },
+                {
+                  "phase": {
+                    "form": "zonking"
+                  },
+                  "steps": 37
+                }
+              ],
+              "steps": 218
+            }
+          },
+          "message": "in the kernel's check of it (a second elaboration, cut short, found no fault: it was elaborating the text at 43:10–43:14): stopped at the step limit (1000 steps a task, where the default is 50000000) — of that elaboration's 218 steps, 45% went to comparisons (unification), 26% to elaborating terms, 16% to putting solutions in place (zonking), 11% to the signature (antt's JSON report has the figures, under `steps.phases`) — the kernel had unfolded `add` and `doubleE`, whose bodies as compiled hold a recursion — it stopped while comparing two types: the type expected of that text is `Id ℕ (add n2k n2k) (doubleE n2k)`, and that text's own type is `Id ℕ (add n2k n2k) (add n2k n2k)`, each as it stood when the comparison began, definitions not unfolded; `--step-limit N` sets the step limit",
+          "span": {
+            "bytes": [
+              1412,
+              1418
+            ],
+            "end": [
+              41,
+              7
+            ],
+            "file": "add-steps.antt",
+            "start": [
+              41,
+              1
+            ]
+          },
+          "summary": "in the kernel's check of it (a second elaboration, cut short, found no fault: it was elaborating the text at 43:10–43:14): stopped at the step limit (1000 steps a task, where the default is 50000000) — …[+563 bytes]",
+          "terms": [
+            {
+              "in": "finding",
+              "text": "Id ℕ (add n2k n2k) (doubleE n2k)"
+            },
+            {
+              "in": "finding",
+              "text": "Id ℕ (add n2k n2k) (add n2k n2k)"
+            }
+          ]
+        }
+      ],
+      "goals": [],
+      "kernel": null,
+      "kernel_checked": false,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 4824,
+        "elaboration_peak_charged_bytes": 4824,
+        "kernel_peak_bytes": 88392,
+        "kernel_peak_charged_bytes": 88392
+      },
+      "name": "same4k",
+      "notes": [
+        {
+          "message": "the kernel's check of this declaration met the step limit. antt then elaborated it again to look for a fault, and stopped after 218 steps with none found: what is said above about that stop comes from that run. A higher step limit may admit the declaration or show a fault",
+          "span": {
+            "bytes": [
+              1412,
+              1418
+            ],
+            "end": [
+              41,
+              7
+            ],
+            "file": "add-steps.antt",
+            "start": [
+              41,
+              1
+            ]
+          }
+        }
+      ],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1412,
+          1418
+        ],
+        "end": [
+          41,
+          7
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          41,
+          1
+        ]
+      },
+      "status": "rejected",
+      "steps": {
+        "elaboration": 218,
+        "generated": 0,
+        "kernel": 1000,
+        "largest_task": {
+          "elaboration": 153,
+          "kernel": 1000
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 25,
+          "terms": 57,
+          "unification": 99,
+          "zonking": 37
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": null,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 310,
+        "kernel_micros": 156,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [
+        {
+          "actual": {
+            "glued": "Id ℕ (addE n2k n2k) (addE n2k n2k)"
+          },
+          "expected": {
+            "glued": "Id ℕ (addE n2k n2k) (doubleE n2k)"
+          },
+          "kind": "ResourceLimit",
+          "limit": "steps",
+          "matter": {
+            "code": "elaboration-met-a-limit",
+            "met": {
+              "bytes": 3136,
+              "limit": "steps",
+              "steps": 1000,
+              "stood_at": 1000
+            },
+            "stopped": {
+              "at": {
+                "from": {
+                  "bytes": [
+                    1600,
+                    1604
+                  ],
+                  "end": [
+                    47,
+                    15
+                  ],
+                  "file": "add-steps.antt",
+                  "start": [
+                    47,
+                    11
+                  ]
+                },
+                "to": {
+                  "bytes": [
+                    1604,
+                    1604
+                  ],
+                  "end": [
+                    47,
+                    15
+                  ],
+                  "file": "add-steps.antt",
+                  "start": [
+                    47,
+                    15
+                  ]
+                }
+              },
+              "compared": {
+                "not_yet_data": "the-comparison-that-a-limit-stopped"
+              },
+              "deciding": null,
+              "phases": [
+                {
+                  "phase": {
+                    "form": "signature"
+                  },
+                  "steps": 25
+                },
+                {
+                  "phase": {
+                    "form": "terms"
+                  },
+                  "steps": 67
+                },
+                {
+                  "phase": {
+                    "form": "unification"
+                  },
+                  "steps": 81
+                },
+                {
+                  "phase": {
+                    "form": "clauses"
+                  },
+                  "steps": 0
+                },
+                {
+                  "phase": {
+                    "form": "confirmation"
+                  },
+                  "steps": 0
+                },
+                {
+                  "phase": {
+                    "form": "zonking"
+                  },
+                  "steps": 45
+                }
+              ],
+              "steps": 218
+            }
+          },
+          "message": "in the kernel's check of it (a second elaboration, cut short, found no fault: it was elaborating the text at 47:11–47:15): stopped at the step limit (1000 steps a task, where the default is 50000000) — of that elaboration's 218 steps, 37% went to comparisons (unification), 30% to elaborating terms, 20% to putting solutions in place (zonking), 11% to the signature (antt's JSON report has the figures, under `steps.phases`) — the kernel had unfolded `addE`, `doubleE` and `add`, whose bodies as compiled hold a recursion — it stopped while comparing two types: the type expected of that text is `Id ℕ (addE n2k n2k) (doubleE n2k)`, and that text's own type is `Id ℕ (addE n2k n2k) (addE n2k n2k)`, each as it stood when the comparison began, definitions not unfolded; `--step-limit N` sets the step limit",
+          "span": {
+            "bytes": [
+              1505,
+              1512
+            ],
+            "end": [
+              45,
+              8
+            ],
+            "file": "add-steps.antt",
+            "start": [
+              45,
+              1
+            ]
+          },
+          "summary": "in the kernel's check of it (a second elaboration, cut short, found no fault: it was elaborating the text at 47:11–47:15): stopped at the step limit (1000 steps a task, where the default is 50000000) — …[+574 bytes]",
+          "terms": [
+            {
+              "in": "finding",
+              "text": "Id ℕ (addE n2k n2k) (doubleE n2k)"
+            },
+            {
+              "in": "finding",
+              "text": "Id ℕ (addE n2k n2k) (addE n2k n2k)"
+            }
+          ]
+        }
+      ],
+      "goals": [],
+      "kernel": null,
+      "kernel_checked": false,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 3136,
+        "elaboration_peak_charged_bytes": 3136,
+        "kernel_peak_bytes": 64824,
+        "kernel_peak_charged_bytes": 64824
+      },
+      "name": "same4kE",
+      "notes": [
+        {
+          "message": "the kernel's check of this declaration met the step limit. antt then elaborated it again to look for a fault, and stopped after 218 steps with none found: what is said above about that stop comes from that run. A higher step limit may admit the declaration or show a fault",
+          "span": {
+            "bytes": [
+              1505,
+              1512
+            ],
+            "end": [
+              45,
+              8
+            ],
+            "file": "add-steps.antt",
+            "start": [
+              45,
+              1
+            ]
+          }
+        }
+      ],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1505,
+          1512
+        ],
+        "end": [
+          45,
+          8
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          45,
+          1
+        ]
+      },
+      "status": "rejected",
+      "steps": {
+        "elaboration": 218,
+        "generated": 0,
+        "kernel": 1000,
+        "largest_task": {
+          "elaboration": 145,
+          "kernel": 1000
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 25,
+          "terms": 67,
+          "unification": 81,
+          "zonking": 45
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 32000,
+          "elaboration": null,
+          "kernel": 0
+        }
+      }
+    }
+  ],
+  "elaborated_this_run": true,
+  "file": "add-steps.antt",
+  "holes": {
+    "declarations": 0,
+    "goals": 0
+  },
+  "module": "bench.add-steps",
+  "modules": [],
+  "origin": "elaborated this run",
+  "reused_declarations": 0,
+  "stopped": null,
+  "trust": {
+    "assumed": [],
+    "clean": true,
+    "limits": {
+      "memory_bytes": 8589934592,
+      "parts_of_very_large_terms": 32000,
+      "steps": 1000
+    },
+    "native_extensions": [],
+    "on_trust": [],
+    "on_trust_elsewhere": 0
+  },
+  "unused_use": [],
+  "verdict": "step-limit"
+}

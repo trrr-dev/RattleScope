@@ -1,0 +1,1083 @@
+{
+  "antt": {
+    "kernel_build": "src-84206f3683e9863fa6b36ad2603925dcde76001f6a97e32112480b8f396e57ec.bid-c87cc8dc71625887c72bcebeda02fe97cd5ddc1c",
+    "version": "0.0.0"
+  },
+  "caught": [],
+  "counters": {
+    "elab_micros": 1040,
+    "elab_peak_bytes": 27680,
+    "elab_peak_charged_bytes": 27680,
+    "elab_steps": 1003,
+    "generated_steps": 239,
+    "kernel_micros": 3443,
+    "kernel_peak_bytes": 650328,
+    "kernel_peak_charged_bytes": 650328,
+    "kernel_steps": 22128,
+    "metas_created": 0,
+    "metas_solved": 0
+  },
+  "declarations": [
+    {
+      "assumed": false,
+      "auxiliary": [],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 248,
+        "kernel_micros": 362,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [],
+        "body_hash": null,
+        "interface_hash": "c96b49e2e3ea48e2c638870c9f7e555f9e2d446074dad3cbe7778e73dbd09b22",
+        "item": "data",
+        "name": "bench.add-steps.ℕ",
+        "sorts": [
+          "bench.add-steps.ℕ"
+        ]
+      },
+      "kernel_checked": true,
+      "kind": "data",
+      "memory": {
+        "elaboration_peak_bytes": 27680,
+        "elaboration_peak_charged_bytes": 27680,
+        "kernel_peak_bytes": 0,
+        "kernel_peak_charged_bytes": 0
+      },
+      "name": "ℕ",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          695,
+          698
+        ],
+        "end": [
+          10,
+          7
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          10,
+          6
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 208,
+        "generated": 239,
+        "kernel": 0,
+        "largest_task": {
+          "elaboration": 208,
+          "kernel": 0
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 208,
+          "terms": 0,
+          "unification": 0,
+          "zonking": 0
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 942,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.add.@unfolding",
+          "type": "ℕ → ℕ → ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 167,
+        "kernel_micros": 124,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{add}",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "47b7f395089be5e9226a032eb1ee376f3cdb4953aa3395c86c44693e1d280a86",
+            "interface_hash": "08946f814a7645a306680b8384ed724a3ac377d3d49dc3df8d31ddfe685b0425",
+            "name": "bench.add-steps.add.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "0599a18731d5b05a2188320913e1c69c4b8d9a7c64660a4589904b9d855f187d",
+        "item": "def",
+        "name": "bench.add-steps.add",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 16464,
+        "elaboration_peak_charged_bytes": 16464,
+        "kernel_peak_bytes": 912,
+        "kernel_peak_charged_bytes": 912
+      },
+      "name": "add",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          749,
+          752
+        ],
+        "end": [
+          14,
+          4
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          14,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 153,
+        "generated": 0,
+        "kernel": 28,
+        "largest_task": {
+          "elaboration": 153,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 42,
+          "confirmation": 64,
+          "signature": 15,
+          "terms": 10,
+          "unification": 0,
+          "zonking": 22
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 144,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.addE.@unfolding",
+          "type": "ℕ → ℕ → ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 144,
+        "kernel_micros": 81,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{addE}",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "47b7f395089be5e9226a032eb1ee376f3cdb4953aa3395c86c44693e1d280a86",
+            "interface_hash": "08946f814a7645a306680b8384ed724a3ac377d3d49dc3df8d31ddfe685b0425",
+            "name": "bench.add-steps.addE.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "7a43867ec07bd94333b70deaac063c60335090ea4a50fb8829a7d440821993e8",
+        "item": "def",
+        "name": "bench.add-steps.addE",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 16464,
+        "elaboration_peak_charged_bytes": 16464,
+        "kernel_peak_bytes": 912,
+        "kernel_peak_charged_bytes": 912
+      },
+      "name": "addE",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          824,
+          828
+        ],
+        "end": [
+          18,
+          5
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          18,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 153,
+        "generated": 0,
+        "kernel": 28,
+        "largest_task": {
+          "elaboration": 153,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 42,
+          "confirmation": 64,
+          "signature": 15,
+          "terms": 10,
+          "unification": 0,
+          "zonking": 22
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 144,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.doubleE.@unfolding",
+          "type": "ℕ → ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 139,
+        "kernel_micros": 80,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{doubleE}",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "ca1421070f2d6d4794b3ba559cdca25636decaf54689fb1d7b22d95628116207",
+            "interface_hash": "6d23d4274a4c1cb23d659b348832090974eb7447fa5c961bf6d380a061ca5d03",
+            "name": "bench.add-steps.doubleE.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "e487ea6e6b9e7b66c5ba5c59e35c3be32e9d6d4097e8624796189a7905a744b4",
+        "item": "def",
+        "name": "bench.add-steps.doubleE",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 9744,
+        "elaboration_peak_charged_bytes": 9744,
+        "kernel_peak_bytes": 872,
+        "kernel_peak_charged_bytes": 872
+      },
+      "name": "doubleE",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          900,
+          907
+        ],
+        "end": [
+          22,
+          8
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          22,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 115,
+        "generated": 0,
+        "kernel": 26,
+        "largest_task": {
+          "elaboration": 115,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 20,
+          "confirmation": 65,
+          "signature": 10,
+          "terms": 5,
+          "unification": 0,
+          "zonking": 15
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 106,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.ten.@unfolding",
+          "type": "ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 37,
+        "kernel_micros": 27,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{ten}",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "46421d68567d81ac65fae6b70f14a91a4bb01213a170d4934a0d448af4041651",
+            "interface_hash": "e706e35edd8572dbffd8b44310522be32759fcbfa1608e3855d1980d2dea16f1",
+            "name": "bench.add-steps.ten.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "97ce0f4343976d8f82768a91315d518ce898b2818c16315cacc785856b958ffe",
+        "item": "def",
+        "name": "bench.add-steps.ten",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 48,
+        "elaboration_peak_charged_bytes": 48,
+        "kernel_peak_bytes": 368,
+        "kernel_peak_charged_bytes": 368
+      },
+      "name": "ten",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          990,
+          993
+        ],
+        "end": [
+          25,
+          4
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          25,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 30,
+        "generated": 0,
+        "kernel": 12,
+        "largest_task": {
+          "elaboration": 30,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 2,
+          "terms": 10,
+          "unification": 0,
+          "zonking": 18
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 40,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.n1k.@unfolding",
+          "type": "ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 38,
+        "kernel_micros": 17,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{n1k}",
+        "bench.add-steps.add",
+        "bench.add-steps.doubleE",
+        "bench.add-steps.ten",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "643caa11ecae149bafcd218bc0dc02d61de9657e9f7c0e59063cb53c49b60a5a",
+            "interface_hash": "e706e35edd8572dbffd8b44310522be32759fcbfa1608e3855d1980d2dea16f1",
+            "name": "bench.add-steps.n1k.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "ccf2175b100a72453c5e0ac66b9c0573336fec746ce72ddd8141eef0fa0d3ad5",
+        "item": "def",
+        "name": "bench.add-steps.n1k",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 48,
+        "elaboration_peak_charged_bytes": 48,
+        "kernel_peak_bytes": 536,
+        "kernel_peak_charged_bytes": 536
+      },
+      "name": "n1k",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1070,
+          1073
+        ],
+        "end": [
+          28,
+          4
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          28,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 40,
+        "generated": 0,
+        "kernel": 13,
+        "largest_task": {
+          "elaboration": 40,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 2,
+          "terms": 15,
+          "unification": 0,
+          "zonking": 23
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 52,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.n2k.@unfolding",
+          "type": "ℕ",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 19,
+        "kernel_micros": 10,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "bench.add-steps.@{n2k}",
+        "bench.add-steps.doubleE",
+        "bench.add-steps.n1k",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "32ec342b17f6781a00722b41531f195bcdd85025b082397c2de46b8a6c5b1d75",
+            "interface_hash": "e706e35edd8572dbffd8b44310522be32759fcbfa1608e3855d1980d2dea16f1",
+            "name": "bench.add-steps.n2k.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "a97dc6aa8e2ff9afcbde78b33b3ead52c263abd3d5af4ea86361427cb5cea420",
+        "item": "def",
+        "name": "bench.add-steps.n2k",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 32,
+        "elaboration_peak_charged_bytes": 32,
+        "kernel_peak_bytes": 88,
+        "kernel_peak_charged_bytes": 88
+      },
+      "name": "n2k",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1196,
+          1199
+        ],
+        "end": [
+          31,
+          4
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          31,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 13,
+        "generated": 0,
+        "kernel": 11,
+        "largest_task": {
+          "elaboration": 13,
+          "kernel": 10
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 2,
+          "terms": 2,
+          "unification": 0,
+          "zonking": 9
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 12,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.same2k.@unfolding",
+          "type": "[ Υ add ∧ Υ doubleE ∧ Υ n1k ∧ Υ n2k ∧ Υ ten ] → Id ℕ (add n1k n1k) n2k",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 61,
+        "kernel_micros": 647,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "Prim.Id",
+        "bench.add-steps.@{add}",
+        "bench.add-steps.@{doubleE}",
+        "bench.add-steps.@{n1k}",
+        "bench.add-steps.@{n2k}",
+        "bench.add-steps.@{same2k}",
+        "bench.add-steps.@{ten}",
+        "bench.add-steps.add",
+        "bench.add-steps.n1k",
+        "bench.add-steps.n2k",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "0eb134db2717a2eee15aa0cc98340ece067a007b97983b9df08224b4561ca05f",
+            "interface_hash": "e89b368ee0850aee73bd409932a4d21c26d27e1954f4b0d45a5c0c8897d56fe3",
+            "name": "bench.add-steps.same2k.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "897e9103d29cfc5268d613bac56ac99b1b387898e2bdec4d5df2a618b87ce272",
+        "item": "def",
+        "name": "bench.add-steps.same2k",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 544,
+        "elaboration_peak_charged_bytes": 544,
+        "kernel_peak_bytes": 327448,
+        "kernel_peak_charged_bytes": 327448
+      },
+      "name": "same2k",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1225,
+          1231
+        ],
+        "end": [
+          34,
+          7
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          34,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 68,
+        "generated": 0,
+        "kernel": 3699,
+        "largest_task": {
+          "elaboration": 68,
+          "kernel": 3687
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 10,
+          "terms": 33,
+          "unification": 0,
+          "zonking": 25
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 46,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.same2kE.@unfolding",
+          "type": "[ Υ add ∧ Υ addE ∧ Υ doubleE ∧ Υ n1k ∧ Υ n2k ∧ Υ ten ] → Id ℕ (addE n1k n1k) n2k",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 73,
+        "kernel_micros": 469,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "Prim.Id",
+        "bench.add-steps.@{addE}",
+        "bench.add-steps.@{add}",
+        "bench.add-steps.@{doubleE}",
+        "bench.add-steps.@{n1k}",
+        "bench.add-steps.@{n2k}",
+        "bench.add-steps.@{same2kE}",
+        "bench.add-steps.@{ten}",
+        "bench.add-steps.addE",
+        "bench.add-steps.n1k",
+        "bench.add-steps.n2k",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "5572d9f7ceeace16b47adfd78024b42d099fb591283d66f20116c64ab0c8f151",
+            "interface_hash": "dbe3a02cd33f2f9bfb37ac6d109f4da9165a55d35e7df6d46cc99fb213f379fe",
+            "name": "bench.add-steps.same2kE.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "41648e8b29b0c72b2e80fb41e51c98ab92fd020bc4be9124cfffa74f95e4e342",
+        "item": "def",
+        "name": "bench.add-steps.same2kE",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 544,
+        "elaboration_peak_charged_bytes": 544,
+        "kernel_peak_bytes": 329416,
+        "kernel_peak_charged_bytes": 329416
+      },
+      "name": "same2kE",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1308,
+          1315
+        ],
+        "end": [
+          38,
+          8
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          38,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 75,
+        "generated": 0,
+        "kernel": 3717,
+        "largest_task": {
+          "elaboration": 75,
+          "kernel": 3704
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 10,
+          "terms": 38,
+          "unification": 0,
+          "zonking": 27
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 50,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.same4k.@unfolding",
+          "type": "[ Υ add ∧ Υ doubleE ∧ Υ n1k ∧ Υ n2k ∧ Υ ten ] → Id ℕ (add n2k n2k) (doubleE n2k)",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 56,
+        "kernel_micros": 926,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "Prim.Id",
+        "bench.add-steps.@{add}",
+        "bench.add-steps.@{doubleE}",
+        "bench.add-steps.@{n1k}",
+        "bench.add-steps.@{n2k}",
+        "bench.add-steps.@{same4k}",
+        "bench.add-steps.@{ten}",
+        "bench.add-steps.add",
+        "bench.add-steps.doubleE",
+        "bench.add-steps.n2k",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "0eb134db2717a2eee15aa0cc98340ece067a007b97983b9df08224b4561ca05f",
+            "interface_hash": "96303448446ff46d0caf16fc929bd81fea1b8065aa3fb97371f3a46fefe6aae1",
+            "name": "bench.add-steps.same4k.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "fd68f1d36b0b3445b20a906c5225706416367e7dee9c6fd7e5b793533acc4060",
+        "item": "def",
+        "name": "bench.add-steps.same4k",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 560,
+        "elaboration_peak_charged_bytes": 560,
+        "kernel_peak_bytes": 648672,
+        "kernel_peak_charged_bytes": 648672
+      },
+      "name": "same4k",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1399,
+          1405
+        ],
+        "end": [
+          42,
+          7
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          42,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 70,
+        "generated": 0,
+        "kernel": 7288,
+        "largest_task": {
+          "elaboration": 70,
+          "kernel": 7276
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 15,
+          "terms": 33,
+          "unification": 0,
+          "zonking": 22
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 48,
+          "kernel": 0
+        }
+      }
+    },
+    {
+      "assumed": false,
+      "auxiliary": [
+        {
+          "body": "(not printed: it is what the declaration's own text elaborates to)",
+          "name": "bench.add-steps.same4kE.@unfolding",
+          "type": "[ Υ add ∧ Υ addE ∧ Υ doubleE ∧ Υ n1k ∧ Υ n2k ∧ Υ ten ] → Id ℕ (addE n2k n2k) (doubleE n2k)",
+          "what": "the declaration's body, which it equals where it unfolds"
+        }
+      ],
+      "clauses_unconfirmed": false,
+      "counters": {
+        "elab_micros": 58,
+        "kernel_micros": 700,
+        "metas_created": 0,
+        "metas_solved": 0
+      },
+      "depends_on": [
+        "Prim.Id",
+        "bench.add-steps.@{addE}",
+        "bench.add-steps.@{add}",
+        "bench.add-steps.@{doubleE}",
+        "bench.add-steps.@{n1k}",
+        "bench.add-steps.@{n2k}",
+        "bench.add-steps.@{same4kE}",
+        "bench.add-steps.@{ten}",
+        "bench.add-steps.addE",
+        "bench.add-steps.doubleE",
+        "bench.add-steps.n2k",
+        "bench.add-steps.ℕ"
+      ],
+      "depends_on_holes": [],
+      "depends_on_unadmitted": [],
+      "errors": [],
+      "goals": [],
+      "kernel": {
+        "auxiliaries": [
+          {
+            "body_hash": "5572d9f7ceeace16b47adfd78024b42d099fb591283d66f20116c64ab0c8f151",
+            "interface_hash": "6d831443ceccb8f0bd32c5c8391d9695f4608d18638e258d0d33bfa880fb9f97",
+            "name": "bench.add-steps.same4kE.@unfolding"
+          }
+        ],
+        "body_hash": null,
+        "interface_hash": "ea1aa61f43b88e11291850267f4d04b698d5a6c1ed9201acf6a5653e885ba57a",
+        "item": "def",
+        "name": "bench.add-steps.same4kE",
+        "sorts": []
+      },
+      "kernel_checked": true,
+      "kind": "definition",
+      "memory": {
+        "elaboration_peak_bytes": 560,
+        "elaboration_peak_charged_bytes": 560,
+        "kernel_peak_bytes": 650328,
+        "kernel_peak_charged_bytes": 650328
+      },
+      "name": "same4kE",
+      "notes": [],
+      "obligations": [],
+      "reused": false,
+      "signature": "admitted",
+      "span": {
+        "bytes": [
+          1492,
+          1499
+        ],
+        "end": [
+          46,
+          8
+        ],
+        "file": "add-steps.antt",
+        "start": [
+          46,
+          1
+        ]
+      },
+      "status": "admitted",
+      "steps": {
+        "elaboration": 78,
+        "generated": 0,
+        "kernel": 7306,
+        "largest_task": {
+          "elaboration": 78,
+          "kernel": 7293
+        },
+        "phases": {
+          "clauses": 0,
+          "confirmation": 0,
+          "signature": 12,
+          "terms": 41,
+          "unification": 0,
+          "zonking": 25
+        },
+        "spent": null,
+        "toil": {
+          "allowed": 1600000000,
+          "elaboration": 52,
+          "kernel": 0
+        }
+      }
+    }
+  ],
+  "elaborated_this_run": true,
+  "file": "add-steps.antt",
+  "holes": {
+    "declarations": 0,
+    "goals": 0
+  },
+  "module": "bench.add-steps",
+  "modules": [],
+  "origin": "elaborated this run",
+  "reused_declarations": 0,
+  "stopped": null,
+  "trust": {
+    "assumed": [],
+    "clean": true,
+    "native_extensions": [],
+    "on_trust": [],
+    "on_trust_elsewhere": 0
+  },
+  "unused_use": [],
+  "verdict": "accepted"
+}

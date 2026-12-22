@@ -1,0 +1,14 @@
+# Python y entornos locales
+__pycache__/
+*.py[cod]
+.venv/
+
+# Cachés y resultados de compilación
+.antt-cache/
+.cache/antt/
+private-cache/
+*.oantt
+/build/
+/dist/
+/target/
+*.egg-info/

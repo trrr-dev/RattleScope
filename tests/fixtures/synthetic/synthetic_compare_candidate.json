@@ -1,0 +1,15 @@
+{
+  "antt": {"version": "synthetic-1", "kernel_build": "synthetic-build"},
+  "module": "synthetic.demo",
+  "file": "/candidate/demo.antt",
+  "verdict": "accepted",
+  "trust": {"limits": {"steps": 100}},
+  "counters": {"kernel_steps": 13, "elab_steps": 4, "generated_steps": 0},
+  "declarations": [
+    {"name": "zero", "status": "admitted", "reused": false, "kernel_checked": true, "steps": {"kernel": 4}},
+    {"name": "null", "status": "admitted", "reused": false, "kernel_checked": true, "steps": {"kernel": null}},
+    {"name": "missing", "status": "admitted", "reused": false, "kernel_checked": true, "steps": {}},
+    {"name": "budget", "status": "admitted", "reused": false, "kernel_checked": true, "steps": {"kernel": 3}},
+    {"name": "new", "status": "admitted", "reused": false, "kernel_checked": true, "steps": {"kernel": 6}}
+  ]
+}

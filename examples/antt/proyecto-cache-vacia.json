@@ -1,0 +1,240 @@
+{
+  "antt": {
+    "kernel_build": "src-84206f3683e9863fa6b36ad2603925dcde76001f6a97e32112480b8f396e57ec.bid-c87cc8dc71625887c72bcebeda02fe97cd5ddc1c",
+    "version": "0.0.0"
+  },
+  "arena": {
+    "args": {
+      "entries": 614,
+      "room": 536870912
+    },
+    "fields": {
+      "entries": 161,
+      "room": 536870912
+    },
+    "level_args": {
+      "entries": 60,
+      "room": 536870912
+    },
+    "nodes": {
+      "entries": 6669,
+      "room": 536870912
+    }
+  },
+  "cache_write_failure": null,
+  "caught": [],
+  "exit_status": 0,
+  "libraries": [
+    {
+      "files_that_are_no_modules": [],
+      "name": "bench",
+      "not_checked": null,
+      "own_modules": [
+        "bench",
+        "bench.add-steps",
+        "bench.nat-rec"
+      ],
+      "reached_modules": [],
+      "src": ".",
+      "sums": {
+        "admitted": 33,
+        "admitted_by_signature": 0,
+        "dependencies": {
+          "loaded": 0,
+          "modules": 0,
+          "not_admitted_in_full": 0,
+          "with_holes": 0
+        },
+        "installed_declarations": 0,
+        "installed_in_modules": 0,
+        "kernel_items_on_trust": 0,
+        "kernel_items_unopened": 0,
+        "modules": 3,
+        "modules_at_a_limit": 0,
+        "modules_loaded": 0,
+        "modules_only_waiting": 0,
+        "modules_stopped_early": 0,
+        "modules_unopened": 0,
+        "modules_with_errors": 0,
+        "modules_with_holes": 0,
+        "modules_with_only_internal_errors": 0,
+        "not_admitted": 0
+      }
+    }
+  ],
+  "limits": {
+    "arena_nodes": 536870912,
+    "memory_bytes": 8589934592,
+    "parts_of_very_large_terms": 1600000000,
+    "process_memory_bytes": 14943939372,
+    "steps": 50000000
+  },
+  "modules": [
+    {
+      "came": "elaborated",
+      "checked_file": {
+        "file_written": true,
+        "found": "not-found",
+        "in_part": false,
+        "over_a_file_in_part": false,
+        "read_at": null,
+        "wrote": "a-checked-file"
+      },
+      "counts": {
+        "admitted": 0,
+        "admitted_by_signature": 0,
+        "axioms": 0,
+        "errors_outside": 0,
+        "rejected": 0,
+        "undetermined": 0,
+        "with_holes": 0
+      },
+      "declaration_reports": [],
+      "elaborated_this_run": true,
+      "file": "./Lib.antt",
+      "holes": {
+        "declarations": 0,
+        "goals": 0
+      },
+      "kernel_checked": true,
+      "kernel_items": null,
+      "leads_to": [],
+      "library": "bench",
+      "name": "bench",
+      "opened": true,
+      "origin": "elaborated this run",
+      "reused_declarations": 0,
+      "steps": {
+        "elaboration": 0,
+        "generated": 0,
+        "kernel": 0,
+        "largest_task": {
+          "elaboration": 0,
+          "kernel": 0
+        }
+      },
+      "stopped": null,
+      "unused_use": [],
+      "verdict": "accepted"
+    },
+    {
+      "came": "elaborated",
+      "checked_file": {
+        "file_written": true,
+        "found": "not-found",
+        "in_part": false,
+        "over_a_file_in_part": false,
+        "read_at": null,
+        "wrote": "a-checked-file"
+      },
+      "counts": {
+        "admitted": 11,
+        "admitted_by_signature": 0,
+        "axioms": 0,
+        "errors_outside": 0,
+        "rejected": 0,
+        "undetermined": 0,
+        "with_holes": 0
+      },
+      "declaration_reports": [],
+      "elaborated_this_run": true,
+      "file": "./add-steps.antt",
+      "holes": {
+        "declarations": 0,
+        "goals": 0
+      },
+      "kernel_checked": true,
+      "kernel_items": null,
+      "leads_to": [],
+      "library": "bench",
+      "name": "bench.add-steps",
+      "opened": true,
+      "origin": "elaborated this run",
+      "reused_declarations": 0,
+      "steps": {
+        "elaboration": 920,
+        "generated": 239,
+        "kernel": 21535,
+        "largest_task": {
+          "elaboration": 208,
+          "kernel": 7276
+        }
+      },
+      "stopped": null,
+      "unused_use": [],
+      "verdict": "accepted"
+    },
+    {
+      "came": "elaborated",
+      "checked_file": {
+        "file_written": true,
+        "found": "not-found",
+        "in_part": false,
+        "over_a_file_in_part": false,
+        "read_at": null,
+        "wrote": "a-checked-file"
+      },
+      "counts": {
+        "admitted": 22,
+        "admitted_by_signature": 0,
+        "axioms": 0,
+        "errors_outside": 0,
+        "rejected": 0,
+        "undetermined": 0,
+        "with_holes": 0
+      },
+      "declaration_reports": [],
+      "elaborated_this_run": true,
+      "file": "./nat-rec.antt",
+      "holes": {
+        "declarations": 0,
+        "goals": 0
+      },
+      "kernel_checked": true,
+      "kernel_items": null,
+      "leads_to": [],
+      "library": "bench",
+      "name": "bench.nat-rec",
+      "opened": true,
+      "origin": "elaborated this run",
+      "reused_declarations": 0,
+      "steps": {
+        "elaboration": 2187,
+        "generated": 360,
+        "kernel": 422,
+        "largest_task": {
+          "elaboration": 293,
+          "kernel": 27
+        }
+      },
+      "stopped": null,
+      "unused_use": [],
+      "verdict": "accepted"
+    }
+  ],
+  "only": null,
+  "project": "./antt-project.json",
+  "seconds": 0.042723597,
+  "started_over": false,
+  "sums": {
+    "admitted": 33,
+    "files_that_are_no_modules": 0,
+    "libraries": 1,
+    "libraries_unchecked": 0,
+    "modules": 3,
+    "modules_at_a_limit": 0,
+    "modules_at_a_limit_among_dependencies": 0,
+    "modules_over_axioms_not_accepted": 0,
+    "modules_stopped_early": 0,
+    "modules_with_errors": 0,
+    "modules_with_errors_among_dependencies": 0,
+    "not_admitted": 0
+  },
+  "trust": {
+    "assumed": [],
+    "clean": true,
+    "native_extensions": [],
+    "on_trust_by_module": []
+  },
+  "verdict": "accepted"
+}

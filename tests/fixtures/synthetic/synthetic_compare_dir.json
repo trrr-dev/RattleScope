@@ -1,0 +1,23 @@
+{
+  "antt": {"version": "synthetic-1", "kernel_build": "synthetic-build"},
+  "project": "/base/antt-project.json",
+  "only": "synthetic",
+  "folder": "/base/src/chapter",
+  "libraries": [{"name": "synthetic", "src": "/base/src"}],
+  "verdict": "accepted",
+  "exit_status": 0,
+  "modules": [
+    {
+      "name": "synthetic.demo",
+      "library": "synthetic",
+      "came": "elaborated",
+      "origin": "elaborated this run",
+      "opened": true,
+      "elaborated_this_run": true,
+      "reused_declarations": 0,
+      "kernel_checked": true,
+      "verdict": "accepted",
+      "steps": {"kernel": 16}
+    }
+  ]
+}

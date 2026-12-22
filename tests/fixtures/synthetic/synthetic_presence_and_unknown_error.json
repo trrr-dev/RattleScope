@@ -1,0 +1,17 @@
+{
+  "module": "synthetic.demo",
+  "verdict": "SyntheticFutureVerdict",
+  "declarations": [
+    {
+      "name": "example",
+      "status": "SyntheticFutureStatus",
+      "steps": { "kernel": 0, "elaboration": null },
+      "counters": { "elab_micros": 0, "kernel_micros": null },
+      "memory": { "kernel_peak_bytes": 0, "kernel_peak_charged_bytes": null },
+      "errors": [
+        { "kind": "SyntheticFutureError", "payload": { "unrecognized": true } },
+        { "message": "Synthetic diagnostic without a kind" }
+      ]
+    }
+  ]
+}

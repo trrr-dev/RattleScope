@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rattlescope"
+version = "0.1.0"
+description = "Inspect verification reports from AnTT"
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+rattlescope = "rattlescope.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
